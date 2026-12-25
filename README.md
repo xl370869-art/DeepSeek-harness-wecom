@@ -34,7 +34,7 @@ An independent out-of-tree [DeepSeek Harness](https://github.com/deepseek-ai/dee
 
 - Node.js 22.19 or later
 - pnpm 10.33.4
-- DeepSeek Harness 0.2.2-rc.5 or later
+- DeepSeek Harness 0.3.0-rc.4 or later
 - A WeCom AI Bot with long connection enabled and a Bot ID/Secret
 
 ## Install from GitHub

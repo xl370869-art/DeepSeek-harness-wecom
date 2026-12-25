@@ -646,11 +646,15 @@ var ConversationManager = class {
       }
     }
     const agentPreset = this.resolveAgentPreset();
+    const meta = {
+      cwd: this.config.cwd,
+      ...agentPreset === void 0 ? {} : { agentPreset }
+    };
     let handle;
     try {
       handle = await this.ctx.agents.create({
         sessionId,
-        meta: { cwd: this.config.cwd, agentPreset },
+        meta,
         agentOptions,
         setup: (agentCtx) => this.setupAgent(agentCtx, agentPreset, id)
       });
